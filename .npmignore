@@ -1,0 +1,12 @@
+src/__tests__/
+examples/
+*.test.ts
+*.test.tsx
+tsconfig.json
+tsup.config.ts
+tsup.umd.config.ts
+vitest.config.ts
+.gitignore
+.github/
+node_modules/
+coverage/
